@@ -25,4 +25,5 @@ I'm building my knowledge, developing creative projects and growing my digital p
 
 ---
 
-*Made with curiosity in Malawi. 🇲🇼*
+*Made with curiosity in Malawi. 🇲🇼*  
+**U'spud u'mingo.**
