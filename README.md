@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Spud Maphuma 🇲🇼
 
-<!--
-**SPUD21-NE/SPUD21-NE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### All-round creative personality | Ideas into impact.
 
-Here are some ideas to get you started:
+I'm from Malawi, and I'm interested in exploring ideas across technology, creativity, entertainment and business. I enjoy learning, experimenting with digital tools and finding new ways to turn ideas into meaningful projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm interested in
+
+- 🚘 **Automotive** — Audi is my main automotive passion, from the RS performance models to the wider Audi lineup.
+- 🎮 **Gaming** — gaming culture, immersive worlds and interactive experiences.
+- 💻 **ICT & Technology** — computers, digital tools, technology and web development.
+- 🎨 **Design & Creativity** — visual design, creative media and bringing ideas to life.
+- 🎵 **Music** — discovering music and finding creative inspiration.
+- 💡 **Entrepreneurship** — business ideas, innovation and opportunities to make a positive impact.
+
+## What I'm exploring
+
+I'm building my knowledge, developing creative projects and growing my digital presence one step at a time.
+
+## Find me online
+
+🌐 **Website:** [Spud Maphuma — Ideas into impact](https://spud21-ne.github.io/spud-maphuma/)
+
+💻 **GitHub:** [@SPUD21-NE](https://github.com/SPUD21-NE)
+
+---
+
+*Made with curiosity in Malawi. 🇲🇼*
